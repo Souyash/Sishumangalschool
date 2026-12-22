@@ -442,6 +442,72 @@ a {
   color: var(--green);
 }
 
+.hero-showcase-reverse {
+  grid-template-columns: 0.95fr 1.05fr;
+  padding-top: 2.25rem;
+  border-top: 1px dashed var(--border);
+}
+
+/* Director Message Section */
+.section-director {
+  background: linear-gradient(135deg, #fff7ed 0%, #ffffff 55%, #f0fdf4 100%);
+  border-block: 1px solid var(--border);
+}
+
+.director-card {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 2.25rem;
+  align-items: center;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 2.25rem;
+  box-shadow: var(--shadow-lg);
+}
+
+.director-quote {
+  font-size: 1.03rem;
+  color: var(--text-muted);
+  margin: 0 0 1.25rem;
+  line-height: 1.75;
+}
+
+.director-quote p {
+  margin: 0 0 0.85rem;
+}
+
+.director-quote p:last-child {
+  margin-bottom: 0;
+}
+
+.director-sign strong {
+  display: block;
+  font-size: 1.08rem;
+  color: var(--text);
+}
+
+.director-sign span {
+  font-size: 0.88rem;
+  color: var(--saffron);
+  font-weight: 700;
+}
+
+.director-photo-frame {
+  border-radius: 18px;
+  overflow: hidden;
+  border: 3px solid var(--saffron-border);
+  box-shadow: var(--shadow);
+  background: var(--surface-alt);
+}
+
+.director-photo-frame img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top center;
+}
+
 /* Detail Grids & Steps */
 .steps-grid {
   display: grid;
@@ -1545,12 +1611,27 @@ a {
 /* Responsive */
 @media (max-width: 960px) {
   .hero-showcase,
+  .hero-showcase-reverse,
+  .director-card,
   .wing-grid,
   .section-split,
   .contact-grid,
   .steps-grid,
   .info-cards-grid {
     grid-template-columns: 1fr;
+  }
+
+  .hero-showcase-reverse .hero-media {
+    order: 2;
+  }
+
+  .hero-showcase-reverse .hero-intro {
+    order: 1;
+  }
+
+  .director-photo-frame {
+    max-width: 320px;
+    margin-inline: auto;
   }
 
   .hero-intro {
