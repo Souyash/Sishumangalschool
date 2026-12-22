@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Admissions | Shishumangaleducation</title>
+  <meta
+    name="description"
+    content="Apply online for Shishumangal Model KG School or SCTC Computer Training Centre under Shishumangaleducation in Aranghata, Nadia."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p>
+        <span class="badge-live">ADMISSIONS OPEN</span>
+        Session: <strong>June 2026 – December 2026</strong> &bull; Aranghata, Nadia
+      </p>
+      <div class="top-bar-contact">
+        <a href="tel:+919732968459">&#128222; +91 9732968459</a>
+        <span class="sep">|</span>
+        <span>Beside Aranghata Girls School</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Shishumangaleducation Home">
+        <div class="brand-logos">
+          <img src="assets/kg-school-logo.jpg" alt="Shishumangal Model KG School Logo" class="mini-logo" />
+          <img src="assets/sctc-logo.jpg" alt="SCTC Shishumangal Computer Logo" class="mini-logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Shishumangaleducation</span>
+          <span class="brand-sub">Aranghata, Nadia &bull; School &amp; Computer Wing</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="kg-school.html">KG School</a>
+        <a href="computer-centre.html">Computer Centre</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+        <a href="admissions.html" class="btn btn-primary btn-sm">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-header-center anim-hero" style="margin-bottom: 0;">
+          <span class="eyebrow">Online Admission Portal</span>
+          <h1>Apply for Admission — Choose Your Wing</h1>
+          <p class="section-lead">
+            Select whether you are applying for <strong>Shishumangal Model KG School</strong> or
+            <strong>SCTC — Shishumangal Computer Centre</strong>. Submit to generate your instant provisional admission slip.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-admissions">
+      <div class="container">
+        <div class="admission-tabs anim-hero anim-delay-1" role="tablist" aria-label="Admission Wing Selection">
+          <button
+            class="tab-btn active"
+            id="tabSchool"
+            role="tab"
+            aria-selected="true"
+            aria-controls="panelSchool"
+          >
+            <img src="assets/kg-school-logo.jpg" alt="" class="tab-icon" />
+            <div>
+              <strong>KG School Admission</strong>
+              <span>Shishumangal Model KG School</span>
+            </div>
+          </button>
+
+          <button
+            class="tab-btn"
+            id="tabComputer"
+            role="tab"
+            aria-selected="false"
+            aria-controls="panelComputer"
+          >
+            <img src="assets/sctc-logo.jpg" alt="" class="tab-icon" />
+            <div>
+              <strong>Computer Centre Admission</strong>
+              <span>SCTC — Shishumangal Computer</span>
+            </div>
+          </button>
+        </div>
+
+        <div class="admission-card anim-hero anim-delay-2" id="admissionCard">
+          <!-- KG School Form -->
+          <form id="panelSchool" class="admission-form active" novalidate>
+            <div class="form-banner form-banner-school">
+              <strong>Shishumangal Model KG School — Admission Application</strong>
+              <span>Aranghata, Nadia (Estd. 2017)</span>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="schoolStudentName">Student Full Name *</label>
+                <input type="text" id="schoolStudentName" name="studentName" placeholder="e.g. Aarav Biswas" required />
+              </div>
+
+              <div class="form-group">
+                <label for="schoolDob">Date of Birth *</label>
+                <input type="date" id="schoolDob" name="dob" required />
+              </div>
+
+              <div class="form-group">
+                <label for="schoolClass">Applying For Class *</label>
+                <select id="schoolClass" name="applyingClass" required>
+                  <option value="">-- Select Class --</option>
+                  <option value="Playgroup">Playgroup (Age 2.5+)</option>
+                  <option value="Nursery">Nursery (Age 3+)</option>
+                  <option value="LKG">LKG (Age 4+)</option>
+                  <option value="UKG">UKG (Age 5+)</option>
+                  <option value="Class I">Class I</option>
+                  <option value="Class II">Class II</option>
+                  <option value="Class III">Class III</option>
+                  <option value="Class IV">Class IV</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="schoolGender">Gender *</label>
+                <select id="schoolGender" name="gender" required>
+                  <option value="">-- Select --</option>
+                  <option value="Boy">Boy</option>
+                  <option value="Girl">Girl</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="schoolParentName">Parent / Guardian Name *</label>
+                <input type="text" id="schoolParentName" name="parentName" placeholder="Father / Mother / Guardian Name" required />
+              </div>
+
+              <div class="form-group">
+                <label for="schoolPhone">Parent Mobile Number *</label>
+                <input type="tel" id="schoolPhone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required />
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="schoolAddress">Village / Para / Full Address *</label>
+                <input type="text" id="schoolAddress" name="address" placeholder="e.g. Aranghata, Nadia" required />
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="schoolNotes">Previous School or Special Notes (Optional)</label>
+                <input type="text" id="schoolNotes" name="notes" placeholder="Any health note or previous school name" />
+              </div>
+            </div>
+
+            <div class="form-error" id="schoolError" role="alert"></div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-school btn-lg">
+                Submit KG School Admission Application
+              </button>
+            </div>
+          </form>
+
+          <!-- SCTC Computer Form -->
+          <form id="panelComputer" class="admission-form" novalidate>
+            <div class="form-banner form-banner-computer">
+              <strong>SCTC — Shishumangal Computer Training Centre Admission</strong>
+              <span>Session: June 2026 – December 2026</span>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="compStudentName">Student Full Name *</label>
+                <input type="text" id="compStudentName" name="studentName" placeholder="e.g. Roni Sarkar" required />
+              </div>
+
+              <div class="form-group">
+                <label for="compPhone">Mobile / WhatsApp Number *</label>
+                <input type="tel" id="compPhone" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required />
+              </div>
+
+              <div class="form-group">
+                <label for="compCourse">Select Computer Course *</label>
+                <select id="compCourse" name="course" required>
+                  <option value="">-- Choose a Course --</option>
+                  <option value="CCA (Bengali Medium) - ₹300/mo">CCA — Bengali Medium (1 Year | ₹300/month)</option>
+                  <option value="CCA (English Medium) - ₹400/mo">CCA — English Medium (1 Year | ₹400/month)</option>
+                  <option value="DCA (Diploma) - ₹400/mo">DCA — Diploma in Computer Application (1 Year | ₹400/month)</option>
+                  <option value="ADCA (Advanced Diploma) - ₹500/mo">ADCA — Advanced Diploma (1.5 Years | ₹500/month)</option>
+                  <option value="Coding (1 Year) - ₹700/mo">Coding (1 Year | ₹700/month)</option>
+                  <option value="Typing Course (3 Months Special Offer) - ₹1,500 Total">Typing Course (3 Months | ₹1,500 Special Offer)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="compAdmissionType">Admission Type *</label>
+                <select id="compAdmissionType" name="admissionType" required>
+                  <option value="Individual Admission">Individual Admission</option>
+                  <option value="Group Admission (Special Discount)">Group Admission (Special Discount)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="compQualification">Highest Qualification *</label>
+                <select id="compQualification" name="qualification" required>
+                  <option value="">-- Select Qualification --</option>
+                  <option value="Class 8 - 10">Class 8 – 10</option>
+                  <option value="Madhyamik (10th Pass)">Madhyamik (10th Pass)</option>
+                  <option value="Higher Secondary (12th Pass)">Higher Secondary (12th Pass)</option>
+                  <option value="Graduate / College Student">Graduate / College Student</option>
+                  <option value="Job Seeker / Other">Job Seeker / Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="compGuardian">Guardian Name *</label>
+                <input type="text" id="compGuardian" name="guardianName" placeholder="Father / Mother / Guardian Name" required />
+              </div>
+
+              <div class="form-group form-group-full">
+                <label for="compAddress">Village / Para / Full Address *</label>
+                <input type="text" id="compAddress" name="address" placeholder="e.g. Aranghata, Nadia" required />
+              </div>
+            </div>
+
+            <div class="fee-preview-box" id="feePreviewBox">
+              <div>
+                <strong>Estimated Fee Summary:</strong>
+                <span id="feePreviewText">Select a course above to view admission &amp; monthly fee details.</span>
+              </div>
+              <span class="kit-mini">Includes ₹500 One-Time Kit (Dress, Bag, Notebook, Pen)</span>
+            </div>
+
+            <div class="form-error" id="compError" role="alert"></div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-computer btn-lg">
+                Submit Computer Course Application
+              </button>
+            </div>
+          </form>
+
+          <!-- Generated Receipt -->
+          <div class="receipt-box" id="receiptBox" hidden>
+            <div class="receipt-header">
+              <span class="receipt-check">&#10004;</span>
+              <div>
+                <h3>Provisional Admission Slip Generated!</h3>
+                <p>Application ID: <strong id="receiptId"></strong> &bull; <span id="receiptDate"></span></p>
+              </div>
+            </div>
+            <div class="receipt-body" id="receiptDetails"></div>
+            <div class="receipt-actions">
+              <a id="whatsappSendBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-school">
+                &#128172; Send to WhatsApp (+91 9732968459)
+              </a>
+              <button type="button" id="printSlipBtn" class="btn btn-outline-computer">
+                &#128424; Print Admission Slip
+              </button>
+              <button type="button" id="newAppBtn" class="btn btn-ghost-dark">
+                Submit Another Application
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Shishumangaleducation</strong>
+        <p>Shishumangal Model KG School (Estd. 2017) &amp; SCTC — Shishumangal Computer Training Centre, Aranghata, Nadia.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>School Wing</h4>
+          <a href="kg-school.html">About KG School</a>
+          <a href="admissions.html?wing=school">School Admission</a>
+        </div>
+        <div>
+          <h4>Computer Wing</h4>
+          <a href="computer-centre.html">About SCTC</a>
+          <a href="computer-centre.html#fees">Fees Structure 2026</a>
+          <a href="admissions.html?wing=computer">Computer Admission</a>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <a href="contact.html">Campus Address</a>
+          <a href="tel:+919732968459">+91 9732968459</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Shishumangaleducation &bull; Quality Education, Bright Future.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

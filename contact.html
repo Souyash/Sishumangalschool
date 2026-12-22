@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact &amp; Campus | Shishumangaleducation</title>
+  <meta
+    name="description"
+    content="Contact Shishumangaleducation — Beside Aranghata Girls School, Aranghata, Nadia. Phone &amp; WhatsApp: +91 9732968459."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p>
+        <span class="badge-live">ADMISSIONS OPEN</span>
+        Session: <strong>June 2026 – December 2026</strong> &bull; Aranghata, Nadia
+      </p>
+      <div class="top-bar-contact">
+        <a href="tel:+919732968459">&#128222; +91 9732968459</a>
+        <span class="sep">|</span>
+        <span>Beside Aranghata Girls School</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Shishumangaleducation Home">
+        <div class="brand-logos">
+          <img src="assets/kg-school-logo.jpg" alt="Shishumangal Model KG School Logo" class="mini-logo" />
+          <img src="assets/sctc-logo.jpg" alt="SCTC Shishumangal Computer Logo" class="mini-logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Shishumangaleducation</span>
+          <span class="brand-sub">Aranghata, Nadia &bull; School &amp; Computer Wing</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="kg-school.html">KG School</a>
+        <a href="computer-centre.html">Computer Centre</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+        <a href="admissions.html" class="btn btn-primary btn-sm">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-header-center anim-hero" style="margin-bottom: 0;">
+          <span class="eyebrow">Visit Our Campus</span>
+          <h1>Contact Shishumangaleducation</h1>
+          <p class="section-lead">
+            Reach out to our Aranghata, Nadia campus for school admission enquiries, computer batch timings, or group admission discounts.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <span class="eyebrow">Campus Details</span>
+            <h2>Aranghata, Nadia</h2>
+            <p>
+              Both <strong>Shishumangal Model KG School</strong> and <strong>SCTC — Shishumangal Computer Training Centre</strong> welcome parents and students for campus visits and admission counselling.
+            </p>
+            <div class="contact-cards">
+              <div class="c-card">
+                <span>&#128205;</span>
+                <div>
+                  <strong>Campus Address</strong>
+                  <p>Beside Aranghata Girls School, Aranghata, Nadia, West Bengal<br /><span class="bn-text">(আড়ংঘাটা গার্লস স্কুলের পাশে)</span></p>
+                </div>
+              </div>
+              <div class="c-card">
+                <span>&#128222;</span>
+                <div>
+                  <strong>Admission Helpline &amp; WhatsApp</strong>
+                  <p><a href="tel:+919732968459">+91 9732968459</a></p>
+                </div>
+              </div>
+              <div class="c-card">
+                <span>&#127979;</span>
+                <div>
+                  <strong>Organization Name</strong>
+                  <p>Shishumangaleducation</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Enquiry Form -->
+          <div class="admission-card reveal" style="--delay: 120ms">
+            <h3 style="margin-top: 0;">Send a Quick Enquiry</h3>
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group form-group-full">
+                  <label for="inqName">Your Name *</label>
+                  <input type="text" id="inqName" placeholder="Full Name" required />
+                </div>
+                <div class="form-group">
+                  <label for="inqPhone">Mobile Number *</label>
+                  <input type="tel" id="inqPhone" placeholder="10-digit mobile" maxlength="10" required />
+                </div>
+                <div class="form-group">
+                  <label for="inqWing">Enquiry For *</label>
+                  <select id="inqWing" required>
+                    <option value="">-- Select Wing --</option>
+                    <option value="Shishumangal Model KG School">KG School</option>
+                    <option value="SCTC Computer Training Centre">Computer Centre (SCTC)</option>
+                  </select>
+                </div>
+                <div class="form-group form-group-full">
+                  <label for="inqMessage">Message / Question *</label>
+                  <textarea id="inqMessage" rows="3" placeholder="Ask about fees, batch timings, or class admission..." required></textarea>
+                </div>
+              </div>
+              <div class="form-error" id="contactError" role="alert"></div>
+              <div class="form-footer">
+                <button type="submit" class="btn btn-computer btn-lg" style="width: 100%;">
+                  &#128172; Send Enquiry via WhatsApp
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Shishumangaleducation</strong>
+        <p>Shishumangal Model KG School (Estd. 2017) &amp; SCTC — Shishumangal Computer Training Centre, Aranghata, Nadia.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>School Wing</h4>
+          <a href="kg-school.html">About KG School</a>
+          <a href="admissions.html?wing=school">School Admission</a>
+        </div>
+        <div>
+          <h4>Computer Wing</h4>
+          <a href="computer-centre.html">About SCTC</a>
+          <a href="computer-centre.html#fees">Fees Structure 2026</a>
+          <a href="admissions.html?wing=computer">Computer Admission</a>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <a href="contact.html">Campus Address</a>
+          <a href="tel:+919732968459">+91 9732968459</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Shishumangaleducation &bull; Quality Education, Bright Future.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
