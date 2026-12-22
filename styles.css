@@ -444,8 +444,7 @@ a {
 
 .hero-showcase-reverse {
   grid-template-columns: 0.95fr 1.05fr;
-  padding-top: 2.25rem;
-  border-top: 1px dashed var(--border);
+  padding-top: 2rem;
 }
 
 /* Director Message Section */
