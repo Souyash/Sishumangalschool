@@ -507,6 +507,66 @@ a {
   object-position: top center;
 }
 
+/* Guiding Ideals / Inspiration Section */
+.section-ideals {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+.ideals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.ideal-card {
+  background: var(--bg);
+  border: 1px solid var(--saffron-border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.ideal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.ideal-frame {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid var(--saffron-border);
+  margin-bottom: 1rem;
+  background: #fff7ed;
+}
+
+.ideal-frame img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.45s ease;
+}
+
+.ideal-card:hover .ideal-frame img {
+  transform: scale(1.03);
+}
+
+.ideal-card h3 {
+  margin: 0 0 0.25rem;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+.ideal-card p {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  font-style: italic;
+}
+
 /* Detail Grids & Steps */
 .steps-grid {
   display: grid;
@@ -1616,7 +1676,8 @@ a {
   .section-split,
   .contact-grid,
   .steps-grid,
-  .info-cards-grid {
+  .info-cards-grid,
+  .ideals-grid {
     grid-template-columns: 1fr;
   }
 
