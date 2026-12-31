@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery | Shishumangaleducation</title>
+  <meta
+    name="description"
+    content="Photo Gallery of Shishumangaleducation — Glimpses of Shishumangal Model KG School and SCTC Computer Training Centre in Aranghata, Nadia."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <p>
+        <span class="badge-live">ADMISSIONS OPEN</span>
+        Session: <strong>June 2026 – December 2026</strong> &bull; Aranghata, Nadia
+      </p>
+      <div class="top-bar-contact">
+        <a href="tel:+919732968459">&#128222; +91 9732968459</a>
+        <span class="sep">|</span>
+        <span>Beside Aranghata Girls School</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Shishumangaleducation Home">
+        <div class="brand-logos">
+          <img src="assets/kg-school-logo.jpg" alt="Shishumangal Model KG School Logo" class="mini-logo" />
+          <img src="assets/sctc-logo.jpg" alt="SCTC Shishumangal Computer Logo" class="mini-logo" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">Shishumangaleducation</span>
+          <span class="brand-sub">Aranghata, Nadia &bull; School &amp; Computer Wing</span>
+        </div>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="index.html">Home</a>
+        <a href="kg-school.html">KG School</a>
+        <a href="computer-centre.html">Computer Centre</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+        <a href="admissions.html" class="btn btn-primary btn-sm">Apply Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="section-header-center anim-hero" style="margin-bottom: 0;">
+          <span class="eyebrow">Campus Moments</span>
+          <h1>Shishumangaleducation Photo Gallery</h1>
+          <p class="section-lead">
+            Explore classroom learning, computer lab sessions, creative activities, and student achievements across both wings in Aranghata, Nadia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Category Filters -->
+        <div class="gallery-filters anim-hero anim-delay-1" role="group" aria-label="Filter gallery by wing">
+          <button type="button" class="filter-btn active" data-filter="all">All Photos</button>
+          <button type="button" class="filter-btn" data-filter="school">KG School</button>
+          <button type="button" class="filter-btn" data-filter="computer">SCTC Computer</button>
+          <button type="button" class="filter-btn" data-filter="campus">Campus &amp; Events</button>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid" id="galleryGrid">
+          <article class="gallery-item reveal" data-category="school">
+            <div class="gallery-thumb">
+              <img src="assets/kg-school-hero.jpg" alt="KG School Classroom Learning" />
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag tag-school">KG School</span>
+              <h3>Joyful Classroom Learning</h3>
+              <p>Young learners building early reading and numeracy skills together.</p>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="school" style="--delay: 70ms">
+            <div class="gallery-thumb">
+              <img src="assets/gallery-kg-drawing.jpg" alt="KG School Drawing and Craft Session" />
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag tag-school">KG School</span>
+              <h3>Drawing &amp; Creative Activities</h3>
+              <p>Hands-on art, coloring, and personal teacher guidance in every class.</p>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="computer" style="--delay: 140ms">
+            <div class="gallery-thumb">
+              <img src="assets/sctc-hero.jpg" alt="SCTC Computer Lab Practical Session" />
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag tag-computer">SCTC Computer</span>
+              <h3>Guided Practical Training</h3>
+              <p>Students learning on modern desktop systems with dedicated instructor support.</p>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="computer" style="--delay: 210ms">
+            <div class="gallery-thumb">
+              <img src="assets/gallery-computer-lab.jpg" alt="AC Computer Lab at SCTC Aranghata" />
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag tag-computer">SCTC Computer</span>
+              <h3>AC &amp; CCTV Computer Classroom</h3>
+              <p>Air-conditioned computer lab for CCA, DCA, ADCA, Coding &amp; Typing batches.</p>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="campus" style="--delay: 280ms">
+            <div class="gallery-thumb">
+              <img src="assets/gallery-certificates.jpg" alt="Students with Course Completion Certificates" />
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag tag-campus">Campus &amp; Events</span>
+              <h3>Course Completion &amp; Certificates</h3>
+              <p>Govt. of India recognized certificates awarded after successful completion.</p>
+            </div>
+          </article>
+
+          <article class="gallery-item reveal" data-category="campus" style="--delay: 350ms">
+            <div class="gallery-thumb">
+              <img src="assets/hero-campus.jpg" alt="Both Wings of Shishumangaleducation" />
+            </div>
+            <div class="gallery-caption">
+              <span class="gallery-tag tag-campus">Campus &amp; Events</span>
+              <h3>Two Wings Under One Organization</h3>
+              <p>Uniting Shishumangal Model KG School and SCTC Computer Training Centre.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">&#8249;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">&#8250;</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Shishumangaleducation</strong>
+        <p>Shishumangal Model KG School (Estd. 2017) &amp; SCTC — Shishumangal Computer Training Centre, Aranghata, Nadia.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>School Wing</h4>
+          <a href="kg-school.html">About KG School</a>
+          <a href="admissions.html?wing=school">School Admission</a>
+        </div>
+        <div>
+          <h4>Computer Wing</h4>
+          <a href="computer-centre.html">About SCTC</a>
+          <a href="computer-centre.html#fees">Fees Structure 2026</a>
+          <a href="admissions.html?wing=computer">Computer Admission</a>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <a href="gallery.html">Photo Gallery</a>
+          <a href="contact.html">Campus Address</a>
+          <a href="tel:+919732968459">+91 9732968459</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Shishumangaleducation &bull; Quality Education, Bright Future.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
